@@ -50,6 +50,21 @@ mean(dat_wide$sd_BMM)
 
 
 
+test <- dat %>%
+  filter(method == "BMM")
+
+length(which(test$est < test$naive))
+
+length(which(test$est < test$naive))/nrow(test)*100
+
+
+test2 <- test[which(test$est < test$naive),] %>%
+  mutate(diff = naive - est,
+         perc_diff = (naive - est)/naive)
+
+mean(test2$diff)
+mean(test2$perc_diff) *100
+
 # Below are the plots prepared for the manuscript
 
 plot1 <- ggplot(data = dat) +

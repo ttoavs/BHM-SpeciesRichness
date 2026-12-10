@@ -13,6 +13,8 @@ Figures/*
 # Exceptions
 !Data/Created/.gitkeep
 !Data/Downloaded/.gitkeep
+!Data/Created/BMM.txt
+!Data/Created/BNE.txt
 !Data/.gitkeep
 !Data/Created
 !Data/Downloaded
